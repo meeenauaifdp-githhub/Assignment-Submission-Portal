@@ -141,7 +141,7 @@
     event.preventDefault();
     if (submissionPending) return;
 
-    if (APPS_SCRIPT_URL.includes("PASTE_YOUR")) {
+    if (APPS_SCRIPT_URL.includes("https://script.google.com/macros/s/AKfycbwQphjB_j0OtnEQDkWYrCWm3dYEg2ayQsMIIv78ADUABXltK2q-BeORVtLoE6X2qO1z/exec")) {
       showNotice("error", "The portal administrator must add the deployed Google Apps Script Web App URL before submissions can be accepted.");
       return;
     }
