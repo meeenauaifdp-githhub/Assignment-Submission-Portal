@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#082b62">
+  <title>Assignment Submission | Universal AI University</title>
+  <style>
+    :root{--navy:#082b62;--blue:#123f83;--lime:#a6d934;--ink:#17243a;--muted:#64748b;--line:#dbe3ee}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f3f6fa}
+    .hero{min-height:260px;background:linear-gradient(90deg,rgba(5,31,77,.93),rgba(5,31,77,.48)),url("assets/uai-banner.webp") center 42%/cover no-repeat;display:flex;align-items:center;padding:42px max(6vw,24px);border-bottom:7px solid var(--lime)}
+    .hero-copy{max-width:760px;color:#fff}
+    .eyebrow{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#d4f38c;margin-bottom:12px}
+    h1{font-size:clamp(32px,5vw,54px);line-height:1.03;margin:0 0 12px;font-weight:800;text-transform:uppercase}
+    .hero p{font-size:17px;margin:0;color:#edf4ff}
+    .wrap{max-width:940px;margin:-30px auto 48px;padding:0 18px;position:relative}
+    .card{background:#fff;border:1px solid #e4eaf2;border-radius:16px;box-shadow:0 16px 40px rgba(16,42,80,.12);overflow:hidden}
+    .card-head{padding:24px 30px 18px;border-bottom:1px solid #edf1f6}
+    .card-head h2{margin:0 0 7px;color:var(--navy);font-size:23px}
+    .card-head p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+    form{padding:26px 30px 30px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .field{margin-bottom:19px}
+    label{display:block;font-size:14px;font-weight:700;margin-bottom:8px;color:#25344c}
+    .required{color:#c0392b}
+    input,select,textarea{width:100%;border:1px solid #cbd5e1;border-radius:9px;padding:13px 14px;font:inherit;font-size:15px;background:#fff;color:var(--ink);outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#3972ba;box-shadow:0 0 0 3px rgba(57,114,186,.13)}
+    input[type=file]{padding:10px;background:#f8fafc}
+    .hint{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.45}
+    .or{display:flex;align-items:center;gap:12px;color:#8793a5;font-size:12px;font-weight:700;margin:4px 0 17px}
+    .or:before,.or:after{content:"";height:1px;background:#e3e9f1;flex:1}
+    .timestamp{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#f2f6fc;border:1px solid #e1e9f4;border-radius:9px;color:#334155;font-size:14px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#1a9b63;display:inline-block}
+    .actions{display:flex;align-items:center;gap:15px;margin-top:23px;flex-wrap:wrap}
+    button{border:0;border-radius:9px;background:var(--navy);color:#fff;font-size:15px;font-weight:700;padding:15px 25px;cursor:pointer;transition:.2s}
+    button:hover{background:#16488d;transform:translateY(-1px)}
+    button:disabled{opacity:.6;cursor:wait;transform:none}
+    .privacy{font-size:12px;color:var(--muted);line-height:1.5;flex:1;min-width:220px}
+    .notice{display:none;margin:0 30px 26px;padding:14px 16px;border-radius:9px;font-size:14px;line-height:1.5}
+    .notice.success{display:block;background:#eaf8f0;color:#17633b;border:1px solid #b8e4c9}
+    .notice.error{display:block;background:#fff1f0;color:#9d2d26;border:1px solid #f1c5c1}
+    footer{text-align:center;color:#718096;font-size:12px;padding:0 15px 28px}
+    @media(max-width:650px){.hero{min-height:225px;padding:32px 22px}.grid{grid-template-columns:1fr;gap:0}.card-head{padding:21px 20px 16px}form{padding:22px 20px}.notice{margin:0 20px 20px}.wrap{margin-top:-20px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">Universal AI University</div>
+      <h1>Assignment<br><span style="color:#a6d934">Submission Portal</span></h1>
+      <p>School of Management · Submit your work securely and on time.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="card-head">
+        <h2>Student Submission Form</h2>
+        <p>Enter your details carefully. Submit either a shareable file link or a file upload. The official submission timestamp is recorded automatically.</p>
+      </div>
+
+      <form id="submissionForm">
+        <div class="grid">
+          <div class="field">
+            <label for="studentName">Student Name <span class="required">*</span></label>
+            <input id="studentName" name="studentName" type="text" maxlength="100" placeholder="Enter your full name" required>
+          </div>
+          <div class="field">
+            <label for="rollNo">Roll Number <span class="required">*</span></label>
+            <input id="rollNo" name="rollNo" type="text" maxlength="40" placeholder="Enter your roll number" required>
+          </div>
+          <div class="field">
+            <label for="course">Course / Subject <span class="required">*</span></label>
+            <input id="course" name="course" type="text" maxlength="120" placeholder="Enter course or subject name" required>
+          </div>
+          <div class="field">
+            <label for="assignment">Assignment Title <span class="required">*</span></label>
+            <input id="assignment" name="assignment" type="text" maxlength="180" placeholder="Enter assignment title" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="submissionLink">Submission Link</label>
+          <input id="submissionLink" name="submissionLink" type="url" placeholder="Paste Google Drive / OneDrive link">
+          <div class="hint">If using Google Drive, set access to “Anyone with the link – Viewer” so the faculty can open it.</div>
+        </div>
+
+        <div class="or">OR UPLOAD YOUR FILE</div>
+        <div class="field">
+          <label for="submissionFile">Choose Submission File</label>
+          <input id="submissionFile" type="file">
+          <div class="hint">All file types are accepted (PDF, DOCX, PPTX, XLSX, images, ZIP and more). Maximum upload size: 10 MB per file. Use a cloud-storage link for larger files.</div>
+        </div>
+
+        <div class="field">
+          <label>Submission time</label>
+          <div class="timestamp"><span class="dot"></span><span>Recorded automatically by the university submission system when you submit.</span></div>
+        </div>
+
+        <div class="actions">
+          <button id="submitBtn" type="submit">Submit Assignment</button>
+          <div class="privacy">Please verify your name, roll number and file/link before submitting. Do not close this page until the submission response appears.</div>
+        </div>
+      </form>
+      <div id="notice" class="notice" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>Universal AI University · School of Management</footer>
+
+<script>
+  // Paste your deployed Google Apps Script Web App URL between the quotes below.
+  // It must end in /exec. A /dev URL only works for the script's own editors.
+  const APPS_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+
+  const form = document.getElementById("submissionForm");
+  const button = document.getElementById("submitBtn");
+  const notice = document.getElementById("notice");
+  let submissionPending = false;
+
+  function showNotice(type, message) {
+    notice.className = "notice " + type;
+    notice.textContent = message;
+  }
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (submissionPending) return;
+
+    if (APPS_SCRIPT_URL.includes("PASTE_YOUR")) {
+      showNotice("error", "The portal administrator must add the deployed Google Apps Script Web App URL before submissions can be accepted.");
+      return;
+    }
+
+    if (!/\/exec$/.test(APPS_SCRIPT_URL.trim())) {
+      showNotice("error", "Portal setup error: the Apps Script URL must end in /exec, not /dev.");
+      return;
+    }
+
+    const link = document.getElementById("submissionLink").value.trim();
+    const file = document.getElementById("submissionFile").files[0];
+    if (!link && !file) {
+      showNotice("error", "Please provide a submission link or upload a file.");
+      return;
+    }
+    if (link && !/^https?:\/\//i.test(link)) {
+      showNotice("error", "Please enter a valid link beginning with https:// or http://.");
+      return;
+    }
+    if (file && file.size > 10 * 1024 * 1024) {
+      showNotice("error", "The selected file is larger than 10 MB. Please use a shareable cloud-storage link.");
+      return;
+    }
+
+    submissionPending = true;
+    button.disabled = true;
+    button.textContent = "Submitting…";
+    showNotice("success", "Your submission is being processed. Please wait…");
+
+    const controller = new AbortController();
+    let timer;
+    try {
+      let fileData = "";
+      let fileName = "";
+      let mimeType = "";
+      if (file) {
+        fileData = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(",")[1]);
+          reader.onerror = () => reject(new Error("Could not read the selected file."));
+          reader.readAsDataURL(file);
+        });
+        fileName = file.name;
+        mimeType = file.type || "application/octet-stream";
+      }
+
+      const payload = {
+        studentName: document.getElementById("studentName").value.trim(),
+        rollNo: document.getElementById("rollNo").value.trim(),
+        course: document.getElementById("course").value.trim(),
+        assignment: document.getElementById("assignment").value.trim(),
+        submissionLink: link,
+        fileName,
+        mimeType,
+        fileData
+      };
+
+      timer = setTimeout(() => controller.abort(), 180000);
+      // text/plain avoids a CORS preflight, which Apps Script cannot answer.
+      const response = await fetch(APPS_SCRIPT_URL.trim(), {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify(payload),
+        signal: controller.signal
+      });
+      const text = await response.text();
+      let result;
+      try {
+        result = JSON.parse(text);
+      } catch (parseError) {
+        console.error("Unexpected backend response:", text.slice(0, 500));
+        throw new Error("The submission system returned an unexpected response. Please contact your faculty.");
+      }
+      if (result.status !== "success") {
+        console.error("Backend error:", result.detail);
+        throw new Error(result.message || "The submission could not be recorded.");
+      }
+      form.reset();
+      showNotice("success", "Your assignment has been recorded successfully at " + result.timestamp +
+        " IST. Submission ID: " + result.submissionId + ". Please save this for reference.");
+    } catch (error) {
+      console.error(error);
+      let message = error.message || "Something went wrong. Please try again.";
+      if (error.name === "AbortError" || error instanceof TypeError) {
+        message = "No confirmation was received from the submission system. Check your connection, and check with your faculty before submitting again, as your work may already have been recorded.";
+      }
+      showNotice("error", message);
+    } finally {
+      clearTimeout(timer);
+      submissionPending = false;
+      button.disabled = false;
+      button.textContent = "Submit Assignment";
+    }
+  });
+</script>
+</body>
+</html>
